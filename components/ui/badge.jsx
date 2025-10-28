@@ -1,0 +1,1 @@
+export function Badge({children, variant="default", className=""}){ const styles = variant==="secondary" ? "bg-gray-100 text-gray-700" : "bg-primary/10 text-primary"; return <span className={`inline-flex items-center px-2 py-1 text-xs rounded-md ${styles} ${className}`}>{children}</span> }

@@ -1,0 +1,1 @@
+export function Progress({ value=0 }){ return <div className="w-full h-2 bg-gray-200 rounded-full overflow-hidden"><div className="h-full bg-primary" style={{width: `${Math.max(0, Math.min(100, value))}%`}}/></div> }

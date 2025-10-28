@@ -1,0 +1,1 @@
+export function Input(props){ return <input {...props} className={"w-full h-9 px-3 border rounded-md outline-none focus:ring " + (props.className||"")} /> }
